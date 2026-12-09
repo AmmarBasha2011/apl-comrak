@@ -1,20 +1,20 @@
 {
-  "name": "comrak",
-  "package": "comrak",
-  "version": "1.0.0",
-  "title": "مكتبة comrak — مكتبة comrak للغة APL للغة APL",
-  "description": "مكتبة comrak للغة APL. كلمات عربية للغة APL تلف حزمة comrak.",
-  "entry": "comrak_funcs.py",
-  "license": "PSF-2.0",
-  "python": ">=3.9",
-  "requires": [
-    "comrak"
-  ],
-  "libraries": [],
-  "keywords": [
-    "apl",
-    "arabic",
-    "comrak"
-  ],
-  "homepage": "https://github.com/AmmarBasha2011/apl-comrak"
+ "name": "comrak",
+ "package": "comrak",
+ "version": "1.0.0",
+ "title": "مكتبة comrak للغة APL",
+ "description": "مكتبة comrak للغة APL. كلمات عربية للغة APL تلف حزمة comrak.",
+ "entry": "comrak_funcs.py",
+ "license": "PSF-2.0",
+ "python": ">=3.9",
+ "requires": [
+  "comrak"
+ ],
+ "libraries": [],
+ "keywords": [
+  "apl",
+  "arabic",
+  "comrak"
+ ],
+ "homepage": "https://github.com/AmmarBasha2011/apl-comrak"
 }
