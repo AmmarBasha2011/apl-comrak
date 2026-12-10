@@ -3,7 +3,7 @@
  "package": "comrak",
  "version": "1.0.0",
  "title": "مكتبة comrak للغة APL",
- "description": "مكتبة comrak للغة APL. كلمات عربية للغة APL تلف حزمة comrak.",
+ "description": "تحليل Markdown بصيغة GFM بأسماء عربية: خيارات التحليل والعرض وأنماط التنبيه.",
  "entry": "comrak_funcs.py",
  "license": "PSF-2.0",
  "python": ">=3.9",
